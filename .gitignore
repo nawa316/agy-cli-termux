@@ -1,0 +1,8 @@
+out/
+work/
+staging/
+*.deb
+*.tar.gz
+*.sha256
+*.log
+.DS_Store
