@@ -23,7 +23,19 @@ Native **Termux `.deb`** packages for **Google Antigravity CLI (`agy`)** support
 
 ---
 
-## Installation
+## Quick Install (One Command — Auto-Detects `aarch64` & `arm`)
+
+Run this inside Termux on either your **Samsung Note 9 (Android 10 `aarch64`)** or your **Android 7.1.1 32-bit Samsung tablet (`arm`)**:
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/nawa316/agy-cli-termux/main/install.sh | bash
+```
+
+The installer automatically detects your Termux architecture, installs the required Termux dependencies (`glibc`, `ca-certificates`, `resolv-conf` on `aarch64`; `openssh`, `rsync` on `arm`), verifies the SHA-256 checksum, and installs the matching `.deb` from GitHub Releases.
+
+---
+
+## Manual Installation
 
 ### 1. Samsung Note 9 / Legacy Android 7–15 (`aarch64`)
 
